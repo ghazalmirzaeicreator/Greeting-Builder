@@ -29,4 +29,5 @@ Finally, createGreeting returns the formatted string: `` ${greeting}, ${fullName
 
 1. Clone the repository:
    `bash
-   git clone https://github.com/ghazalmirzaei/GreetingBuilder.git
+   git clone https://github.com/ghazalmirzaeicreator/Greeting-Builder.git
+
